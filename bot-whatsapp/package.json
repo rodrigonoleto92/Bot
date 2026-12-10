@@ -1,0 +1,14 @@
+{
+  "name": "bot-whatsapp-grupo",
+  "version": "1.0.0",
+  "description": "Envia mensagens automáticas e agendadas em um grupo do WhatsApp",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "qrcode": "^1.5.3",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}
